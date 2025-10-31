@@ -22,16 +22,16 @@ function calculIMC(poids, taille) {
     result = poids / (taille * taille)
 
     if (result < 18.5) {
-        messIMC = " votre IMC est sous la norme";
+        messIMC = " il indique que vous êtes en dessous de la norme";
 
     } else if (result <= 24.9) {
-        messIMC = " votre IMC est normal";
+        messIMC = " il indique que vous êtes dans la norme";
 
     } else if (result < 29.9) {
-        messIMC = "votre IMC indique un Surpoids"
+        messIMC = " il indique que vous êtes en surpoids"
 
     } else {
-        messIMC = "votre IMC indique une Obésité";
+        messIMC = "il indique que vous êtes en état d'obésité";
 
     }
     return result
@@ -46,7 +46,7 @@ form.addEventListener("submit", (e) => {
   
     document.querySelector("#info").appendChild(showDiv)    //  Ne pas appendChil un élément sur le body, le faire sur un élément précis        
     showDiv.classList.add("show-div")
-    showDiv.textContent = `Votre IMC est de ${result.toFixed(2)}   ${messIMC}`
+    showDiv.textContent = `Votre IMC est de ${result.toFixed(2)},   ${messIMC}`
    
      if (isNaN(inputOne) || isNaN(inputTwo)) {
         showDiv.textContent = "Veuillez saisir des chiffres pour le poids et la taille "
