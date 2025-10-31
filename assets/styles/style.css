@@ -56,6 +56,8 @@ h2 {
     width: 30%;
     text-align: center;
     cursor: pointer;
+    transition: 0.5s ease;
+    
 
 }
 
@@ -67,19 +69,22 @@ h2 {
     width: 30%;
     text-align: center;
     cursor: pointer;
+    transition: 0.5s ease;
 
 }
 
 .btn-submitOne:hover {
 
     background-color: rgb(3, 115, 3);
-    color: #333
+    color: white;
+    transform: scale(0.9);
 }
 
 .btn-submitTwo:hover {
 
     background-color: rgb(246, 163, 9);
-    color: #333
+    color: #333;
+    transform: scale(0.9);
 }
 
 .show-div {
