@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice IMC</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
+</head>
+<header>
+    <h1>Calculatrice IMC </h1>
+</header>
+
+<body>
+    <main>
+        <section>
+            <h2>Veuillez entrer vos valeurs pour calculer votre IMC</h2>
+            <div class="form-container">
+                <form id="form">
+                    <div class="input-box">
+                        <label for="inputOne"></label>
+                        <input type="text" id="input-one" placeholder="Entrer votre poids en Kg">
+
+                        <label for="input-two"></label>
+                        <input type="text" id="input-two" placeholder="Entrer votre taille en mètre">
+                    </div>
+                    <div class="btn">
+                        <button type="submit" class="btn-submitOne">Valider</button>
+                        <button type="reset" class="btn-submitTwo" id="btn-update">Actualiser</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="info">
+        </section>
+    </main>
+    <script src="./assets/scripts/main.js"></script>
+</body>
+
+</html>
