@@ -98,6 +98,7 @@ h2 {
     margin: 10px auto;
     color: white;
     margin-top: 50px;
+    animation: anim 0.5s linear;
 }
 
 @media screen and (max-width : 705px) {
@@ -110,5 +111,11 @@ h2 {
     .btn-submitOne,
     .btn-submitTwo {
         width: 50%
+    }
+}
+
+@keyframes anim {
+    from{
+        transform: translateY(-80px);
     }
 }
